@@ -1,0 +1,119 @@
+{
+  "_version": "1.76.0",
+  "sap.app": {
+    "id": "com.stef.calender.planningcalender",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.18.5",
+      "toolsId": "01318056-f32f-4d55-bee2-ddb51e8f4d34"
+    },
+    "crossNavigation": {
+      "inbounds": {
+        "Planning_Calender-Display": {
+          "semanticObject": "Planning_Calender",
+          "action": "Display",
+          "title": "{{Planning_Calender-Display.flpTitle}}",
+          "signature": {
+            "parameters": {},
+            "additionalParameters": "allowed"
+          }
+        }
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.139.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "com.stef.calender.planningcalender.i18n.i18n"
+        }
+      },
+      "teamModel": {
+        "type": "sap.ui.model.json.JSONModel",
+        "uri": "model/calendarData.json"
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "com.stef.calender.planningcalender.view",
+        "async": true,
+        "viewPath": "com.stef.calender.planningcalender.view"
+      },
+      "routes": [
+        {
+          "name": "RouteCalender",
+          "pattern": ":?query:",
+          "target": [
+            "TargetCalender"
+          ]
+        }
+      ],
+      "targets": {
+        "TargetCalender": {
+          "id": "Calender",
+          "name": "Calender"
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "com.stef.calender.planningcalender.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  },
+  "sap.cloud": {
+    "public": true,
+    "service": "comstefcalenderplanningcalender"
+  }
+}

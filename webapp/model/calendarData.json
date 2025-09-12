@@ -1,0 +1,232 @@
+{
+  "startDate": "2025-09-13T08:00:00.000Z",
+  "people": [
+    {
+      "pic": "test-resources/sap/ui/documentation/sdk/images/venkatanarasimharaju.png",
+      "name": "Venkatanarasimharaju",
+      "role": "Solution Architect",
+      "appointments": [
+        {
+          "start": "2025-09-13T08:00:00.000Z",
+          "end": "2025-09-13T10:00:00.000Z",
+          "title": "Architecture Review",
+          "info": "Conference Room A",
+          "type": "Type01",
+          "pic": "sap-icon://desktop-mobile"
+        },
+        {
+          "start": "2025-09-13T11:00:00.000Z",
+          "end": "2025-09-13T12:30:00.000Z",
+          "title": "Technical Planning",
+          "info": "Online Meeting",
+          "type": "Type03",
+          "pic": "sap-icon://laptop"
+        },
+        {
+          "start": "2025-09-14T09:00:00.000Z",
+          "end": "2025-09-14T11:00:00.000Z",
+          "title": "Solution Design",
+          "info": "Design Studio",
+          "type": "Type02"
+        },
+        {
+          "start": "2025-09-15T14:00:00.000Z",
+          "end": "2025-09-15T16:00:00.000Z",
+          "title": "Client Presentation",
+          "info": "Board Room",
+          "type": "Type04",
+          "pic": "sap-icon://business-suite"
+        },
+        {
+          "start": "2025-09-16T10:00:00.000Z",
+          "end": "2025-09-16T12:00:00.000Z",
+          "title": "Team Sync",
+          "info": "Meeting Room B",
+          "type": "Type07",
+          "pic": "sap-icon://group"
+        }
+      ]
+    },
+    {
+      "pic": "test-resources/sap/ui/documentation/sdk/images/veerabhadra_rao.png",
+      "name": "Veerabhadra Rao",
+      "role": "ERP Service Delivery Head",
+      "appointments": [
+        {
+          "start": "2025-09-13T09:00:00.000Z",
+          "end": "2025-09-13T10:30:00.000Z",
+          "title": "Service Review",
+          "info": "Operations Center",
+          "type": "Type05",
+          "pic": "sap-icon://businessman"
+        },
+        {
+          "start": "2025-09-13T13:00:00.000Z",
+          "end": "2025-09-13T15:00:00.000Z",
+          "title": "Delivery Planning",
+          "info": "Conference Room C",
+          "type": "Type01"
+        },
+        {
+          "start": "2025-09-14T10:00:00.000Z",
+          "end": "2025-09-14T12:00:00.000Z",
+          "title": "Client Call",
+          "info": "Video Conference",
+          "type": "Type03",
+          "pic": "sap-icon://video"
+        },
+        {
+          "start": "2025-09-17T09:00:00.000Z",
+          "end": "2025-09-17T11:00:00.000Z",
+          "title": "Performance Review",
+          "info": "HR Room",
+          "type": "Type08"
+        },
+        {
+          "start": "2025-09-18T14:00:00.000Z",
+          "end": "2025-09-18T17:00:00.000Z",
+          "title": "Strategic Meeting",
+          "info": "Executive Boardroom",
+          "type": "Type02",
+          "pic": "sap-icon://strategy"
+        }
+      ]
+    },
+    {
+      "pic": "test-resources/sap/ui/documentation/sdk/images/anil_keerthi.png",
+      "name": "Anil Keerthi",
+      "role": "Developer",
+      "appointments": [
+        {
+          "start": "2025-09-13T08:30:00.000Z",
+          "end": "2025-09-13T10:00:00.000Z",
+          "title": "Code Review",
+          "info": "Development Lab",
+          "type": "Type01",
+          "pic": "sap-icon://inspect"
+        },
+        {
+          "start": "2025-09-13T10:30:00.000Z",
+          "end": "2025-09-13T12:00:00.000Z",
+          "title": "Sprint Planning",
+          "info": "Agile Room",
+          "type": "Type07"
+        },
+        {
+          "start": "2025-09-14T14:00:00.000Z",
+          "end": "2025-09-14T16:30:00.000Z",
+          "title": "Feature Development",
+          "info": "Workstation 5",
+          "type": "Type03",
+          "pic": "sap-icon://program-triangles"
+        },
+        {
+          "start": "2025-09-15T09:00:00.000Z",
+          "end": "2025-09-15T11:00:00.000Z",
+          "title": "Bug Fixing",
+          "info": "Debug Station",
+          "type": "Type08"
+        },
+        {
+          "start": "2025-09-16T13:00:00.000Z",
+          "end": "2025-09-16T15:00:00.000Z",
+          "title": "Testing Session",
+          "info": "QA Lab",
+          "type": "Type02",
+          "pic": "sap-icon://lab"
+        }
+      ]
+    },
+    {
+      "pic": "test-resources/sap/ui/documentation/sdk/images/kavin.png",
+      "name": "Kavin",
+      "role": "Developer",
+      "appointments": [
+        {
+          "start": "2025-09-13T09:00:00.000Z",
+          "end": "2025-09-13T11:00:00.000Z",
+          "title": "Database Design",
+          "info": "Data Center",
+          "type": "Type04",
+          "pic": "sap-icon://database"
+        },
+        {
+          "start": "2025-09-13T14:00:00.000Z",
+          "end": "2025-09-13T16:00:00.000Z",
+          "title": "API Development",
+          "info": "Dev Environment",
+          "type": "Type01"
+        },
+        {
+          "start": "2025-09-14T10:00:00.000Z",
+          "end": "2025-09-14T12:30:00.000Z",
+          "title": "Integration Testing",
+          "info": "Test Lab",
+          "type": "Type02",
+          "pic": "sap-icon://chain-link"
+        },
+        {
+          "start": "2025-09-15T15:00:00.000Z",
+          "end": "2025-09-15T17:00:00.000Z",
+          "title": "Documentation",
+          "info": "Quiet Zone",
+          "type": "Type05"
+        },
+        {
+          "start": "2025-09-19T09:00:00.000Z",
+          "end": "2025-09-19T12:00:00.000Z",
+          "title": "Knowledge Transfer",
+          "info": "Training Room",
+          "type": "Type07",
+          "pic": "sap-icon://learning-assistant"
+        }
+      ]
+    },
+    {
+      "pic": "test-resources/sap/ui/documentation/sdk/images/john_doe.png",
+      "name": "John Doe",
+      "role": "Developer",
+      "appointments": [
+        {
+          "start": "2025-09-13T08:00:00.000Z",
+          "end": "2025-09-13T09:30:00.000Z",
+          "title": "Daily Standup",
+          "info": "Scrum Room",
+          "type": "Type07",
+          "pic": "sap-icon://discussion-2"
+        },
+        {
+          "start": "2025-09-13T11:00:00.000Z",
+          "end": "2025-09-13T13:00:00.000Z",
+          "title": "Frontend Development",
+          "info": "UI Lab",
+          "type": "Type03",
+          "pic": "sap-icon://browser"
+        },
+        {
+          "start": "2025-09-14T09:00:00.000Z",
+          "end": "2025-09-14T11:30:00.000Z",
+          "title": "User Story Review",
+          "info": "Product Room",
+          "type": "Type01"
+        },
+        {
+          "start": "2025-09-16T14:00:00.000Z",
+          "end": "2025-09-16T16:00:00.000Z",
+          "title": "Performance Optimization",
+          "info": "Performance Lab",
+          "type": "Type08",
+          "pic": "sap-icon://performance"
+        },
+        {
+          "start": "2025-09-20T10:00:00.000Z",
+          "end": "2025-09-20T12:00:00.000Z",
+          "title": "Deployment Planning",
+          "info": "DevOps Center",
+          "type": "Type02",
+          "pic": "sap-icon://cloud"
+        }
+      ]
+    }
+  ]
+}

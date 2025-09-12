@@ -1,0 +1,55 @@
+<mvc:View controllerName="com.stef.calender.planningcalender.controller.Calender" 
+    xmlns:mvc="sap.ui.core.mvc" 
+    xmlns:core="sap.ui.core" 
+    xmlns:unified="sap.ui.unified" 
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+        <VBox class="sapUiSmallMargin">
+            <PlanningCalendar id="PC1" 
+                startDate="{teamModel>/startDate}" 
+                rows="{teamModel>/people}" 
+                stickyHeader="true" 
+                intervalSelect="true"
+                appointmentsVisualization="Filled">
+                <toolbarContent>
+                    <Title text="Title" titleStyle="H4"/>
+                    <Label text="Logged in as" />
+                    <Select id="userRole" change="handleRoleChange" selectedKey="admin" width="230px">
+                         <items>
+                            <core:Item key="admin" text="Admin" />
+                            <core:Item key="manager" text="Manager" />
+                        </items>
+                    </Select>
+                    	<Button id="addButton" icon="sap-icon://add" press="handleAppointmentCreate" tooltip="Add"/>
+                </toolbarContent>
+                <rows>
+                    <PlanningCalendarRow 
+                        icon="{teamModel>pic}" 
+                        title="{teamModel>name}" 
+                        text="{teamModel>role}" 
+                        enableAppointmentsDragAndDrop="{path:'teamModel>name', formatter:'.canModifyAppointments'}" 
+                        enableAppointmentsResize="{path:'teamModel>name', formatter:'.canModifyAppointments'}" 
+                        enableAppointmentsCreate="{path:'teamModel>name', formatter:'.canModifyAppointments'}"
+                        appointmentDrop="handleAppointmentDrop" 
+                        appointmentDragEnter="handleAppointmentDragEnter" 
+                        appointmentResize="handleAppointmentResize" 
+                        appointmentCreate="handleAppointmentCreate" 
+                        
+                        appointments="{path : 'teamModel>appointments', templateShareable: false}">
+                        <appointments>
+                            <unified:CalendarAppointment 
+                                startDate="{teamModel>start}" 
+                                endDate="{teamModel>end}" 
+                                icon="{teamModel>pic}" 
+                                title="{teamModel>title}" 
+                                text="{teamModel>info}" 
+                                type="{teamModel>type}" 
+                                tentative="{teamModel>tentative}">
+                            </unified:CalendarAppointment>
+                        </appointments>
+                    </PlanningCalendarRow>
+                </rows>
+            </PlanningCalendar>
+        </VBox>
+    </Page>
+</mvc:View>
